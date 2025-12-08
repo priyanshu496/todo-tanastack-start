@@ -1,5 +1,5 @@
 {
-  "projectName": "todo",
+  "projectName": "test-tanstack-start",
   "mode": "file-router",
   "typescript": true,
   "tailwind": true,
@@ -13,9 +13,10 @@
   "version": 1,
   "framework": "react-cra",
   "chosenAddOns": [
-    "biome",
+    "eslint",
     "nitro",
     "start",
+    "compiler",
     "drizzle",
     "shadcn"
   ]
